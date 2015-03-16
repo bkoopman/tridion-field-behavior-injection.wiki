@@ -1,3 +1,3 @@
 - [Overview](Overview)
 - [Requirements](Requirements)
-- [Requirements](Requirements)
+- [Getting Started](GetStarted)
